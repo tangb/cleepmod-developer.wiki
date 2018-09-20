@@ -54,8 +54,19 @@ CleepOS is developed in Python and all modules are loaded dynamically inside app
 
 Python 2.7 is current version of Python language. Project is born in 2016 and at this time python 2.7 had better performance than 3.X version. this is no longer the case.
 
+All backend files must be located in your module backend directory.
+
 ## Frontend
 Frontend is an Angular application. Angular 1.X has been choosen at the beginning of the project and is mature and stable for CleepOS usage that have minimal needs.
 
-## developer module
-TODO
+All frontend files must be located in your module frontend directory.
+
+## Developer module
+### Sync
+Before developing your must start manually remotedev. Once started all local modifications will be pushed to your device in appropriate directories.
+
+All remote files changes will also be pushed on your local environment (with some limitations but the idea is not to work on your remote device).
+
+### Log
+Remotedev is able to watch for device log file and send all new log messages on your local CleepOS root dir on a file named `remotedev_[deviceip].log`
+

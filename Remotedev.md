@@ -3,6 +3,7 @@ Remotedev is an application that allows automatic synchronisation of your develo
 # Installation
 On your device the application is installed with the developer plugin as a service.
 On your development environment simply type following commands on a admin terminal:
+
 Linux/MacOs
 ```
 pip install remotedev

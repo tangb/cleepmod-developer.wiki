@@ -1,0 +1,30 @@
+New CleepOS application consists of a main module that implements some functionalities specific to your module.
+
+# Module type #
+First of all you have to choose between one of available type of module:
+* Generic module
+* Renderable module
+* Resource module
+
+## Generic module (_RaspIotModule_) ##
+A standard module is a application that needs no specific features.
+It implements all necessary stuff to work like:
+* Log handling
+* Module configuration handling
+* Application debug
+* Devices handling
+* Service start/stop
+* Message bus handling
+
+**All other following type of modules inherit from this module to implement all those generic features**
+
+## Renderable module (_RaspIotRenderer_) ##
+A renderable module is a module which have capabilities to render some events.
+A typical renderable module is a module that display some infos on a screen, but it can be also a module that send email.
+
+## Resource module (_RaspIotResource_) ##
+Resource module is a more specific module, it implements some lock on a specific physical resources.
+
+A real exemple of a resource module is a module that needs audio hardware. It needs to get the right to get the resource before using it.
+
+This functionnalities are implemented as method in

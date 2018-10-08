@@ -1,5 +1,7 @@
 New CleepOS application consists of a main module that implements some functionalities specific to your module.
 
+So the first thing to do is to identify which type of module you wish to implement.
+
 # Module type #
 First of all you have to choose between one of available type of module:
 * Generic module

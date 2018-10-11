@@ -21,7 +21,7 @@ To develop a new application you need to install python and download some source
 
 At end you should get environement like this:
 ```
-<your dev dir>
+<CleepOS dir>
 ├── bin
 ├── debian
 ├── html
@@ -47,10 +47,17 @@ Remotedev is configured as server on the device and listen for client connection
 ## Application structure ##
 A CleepOS application is composed of specific directory structure to handle properly frontend and backend files. You can initiate your repository with structure like this:
 ```
-<app root>
-├── backend
-├── frontend
-├── scripts
+<CleepOS dir>
+├── bin
+├── debian
+├── html
+├── modules
+    ├── MyApp
+        ├── backend
+        ├── frontend
+        ├── scripts
+    ├── ...
+├── ...
 ```
 
 * _Backend_ directory contains all your application python backend files. You can add subdirectories if you want to arrange your code.

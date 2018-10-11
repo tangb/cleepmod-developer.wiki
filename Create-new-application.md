@@ -18,14 +18,26 @@ It implements all necessary stuff to work like:
 * Service start/stop
 * Message bus handling
 
-**All other following types inherit from this module to implement all these generic features**
+> **All other following types inherit from this module and implement all these generic features**
+
+### Skeleton ###
+If you want to inherit from RaspIotModule, follow this [tutorial](Module-RaspIotModule) that explains all necessary steps to realize.
 
 ## Renderable module (_RaspIotRenderer_) ##
 A renderable module is a module which have capabilities to render some events.
 A typical renderable module is a module that display some infos on a screen, but it can be also a module that send email.
+
+### Skeleton ###
+If you want to inherit from RaspIotModule, follow this [tutorial](Module-RaspIotRenderer) that explains all necessary steps to realize.
 
 ## Resource module (_RaspIotResource_) ##
 Resource module is a more specific module, it implements some lock on a specific physical resources.
 
 A real exemple of a resource module is a module that needs audio hardware. It needs to get the right to get the resource before using it.
 
+### Skeleton ###
+If you want to inherit from RaspIotRenderer, follow this [tutorial](Module-RaspIotResource) that explains all necessary steps to realize.
+
+
+
+## Command message ##

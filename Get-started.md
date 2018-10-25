@@ -75,4 +75,4 @@ remotedev.py
 ```
 **Don't forget to launch remotedev each time you start to develop !**
 
-Now you're ready! Follow the page [how to create new application](CreateNewApplication) to start developing you're own application.
+Now you're ready! Follow the page [how to create new application](Create-new-application) to start developing you're own application.

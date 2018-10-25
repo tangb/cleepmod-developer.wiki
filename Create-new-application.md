@@ -28,7 +28,7 @@ A renderable module is a module which have capabilities to render some events.
 A typical renderable module is a module that display some infos on a screen, but it can be also a module that send email.
 
 ### Skeleton ###
-If you want to inherit from RaspIotModule, follow this [tutorial](Module-RaspIotRenderer) that explains all necessary steps to realize.
+If you want to inherit from RaspIotRenderer, follow this [tutorial](Module-RaspIotRenderer) that explains all necessary steps to realize.
 
 ## Resource module (_RaspIotResource_) ##
 Resource module is a more specific module, it implements some lock on a specific physical resources.
@@ -36,7 +36,7 @@ Resource module is a more specific module, it implements some lock on a specific
 A real exemple of a resource module is a module that needs audio hardware. It needs to get the right to get the resource before using it.
 
 ### Skeleton ###
-If you want to inherit from RaspIotRenderer, follow this [tutorial](Module-RaspIotResource) that explains all necessary steps to realize.
+If you want to inherit from RaspIotResource, follow this [tutorial](Module-RaspIotResource) that explains all necessary steps to realize.
 
 
 

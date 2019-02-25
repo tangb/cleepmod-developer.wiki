@@ -1,11 +1,15 @@
 All application modules are connected to each other by an internal bus. On this bus 2 types of messages are passing through:
 * _Command messages_ are typically a method a module offers to other module and system. A command is designed to execute something (force local weather update, turn on GPIO1...)
-* _Event messages_ are messages a module pushes to application to give feedback of something that occured (time has changed, motion sensor is triggered...)
+* _Event messages_ are messages a module pushes to application to give feedback of something that occurred (time has changed, motion sensor is triggered...)
+
+The internal bus is home-made bus that doesn't need external software. It's simply a list of queues instantiated at application startup for each installed modules. Queues are implement like FIFO and they does not support retries. To avoid saturation, messages are destroyed after specified timeout.
 
 All modules inherits from BusClient class that connects module to internal bus and makes it available to each other. 
 
 # Commands #
-Commands are directly the name of module methods.
+Commands are directly the name of class methods.
+
+Private class methods (methods starting by `_`) and class members are not exposed to other modules.
 
 To call a command on a module, use the function `self.send_command(command, to, params=None, timeout=3.0)` where:
 * _command_ is the name of the command to call
@@ -100,3 +104,9 @@ Render function is a specific event feature that is handled only by [renderer mo
 Function signature is `render(types, params=None)` where:
 * _types_ is a list of type that should render the event
 * _params_ is a dict of event parameters. Parameters are specific to each event.
+
+# Troubleshoot #
+Sometimes some timeout occurs without reason. Maybe you introduced loop in your code and the second message will failed after timeout. So take care and keep in mind there is no watchdog implemented to detect this behavior!
+
+    module1 --cmd1--> module2 --cmd2--> module1
+

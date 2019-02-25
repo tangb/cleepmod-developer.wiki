@@ -8,15 +8,14 @@ Developing on CleepOS is really simple. What you need is:
 # Installation #
 * Download and install [CleepDesktop](https://github.com/tangb/CleepDesktop/releases), the software dedicated to manage your devices.
 * Go to `install device` page and prepare the SD card following all page steps.
-* Once SD card installed, insert it into your Raspberry pi, connect it to power supply and 
-* Wait for the device to appear in devices list (on left side panel of CleepDesktop) and click on it
-* Once on device application, click on app icon on right top menu and click on `+` button on the bottom of the page
+* Once SD card installed, insert it into your Raspberry pi, connect it to power supply and wait for the device to appear in devices list (on left side panel of CleepDesktop) then click on it
+* Once on device application (right panel), click on `apps` icon on right top menu and click on `+` button on the bottom of the page
 * Search `developer` application and install it
 
 # Preparation #
 To develop a new application you need to install python and download some source code:
 * Go to python official [downloads page](https://www.python.org/downloads/) and install version for your platform
-* Get CleepOS project sources `git clone https://github.com/tangb/cleep-os.git`
+* Get CleepOS project sources `git clone https://github.com/tangb/cleep-os.git` **=> This repo doesn't contain yet source code**
 * And clone repository of your application in `<cleepos root dir>/modules` directory you need to create before.
 
 At end you should get environement like this:

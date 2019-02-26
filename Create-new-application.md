@@ -9,7 +9,7 @@ First of all you have to choose between one of available type of module:
 * Resource module
 
 ## Generic module (_RaspIotModule_) ##
-A standard module is a application that needs no specific features.
+A standard module is a application that needs no specific feature.
 It implements all necessary stuff to work like:
 * Log handling
 * Module configuration handling

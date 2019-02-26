@@ -21,4 +21,4 @@ A module is supposed to be distributed in CleepOs market and therefore must foll
 * It must inherits from one of RaspIot base class (it allows your module to use internal bus and some extra behavior)
 * It must contains some specific members that describe your module (version, description, category...)
 
-# CleepOs graphic representation #
+# CleepOs diagram #

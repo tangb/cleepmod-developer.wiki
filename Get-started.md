@@ -1,9 +1,14 @@
-Developing on CleepOS is really simple. What you need is:
+Developing on CleepOS is quiet simple. What you need is:
 * A Raspberry pi (using powerful one is advised)
 * A power supply for the raspberry pi
 * A SD card (4Gb minimum)
 * All hardware you need to develop your application in case of driver
 * Some knowledge on [Python 2](https://www.python.org/) and [AngularJS](https://angularjs.org/) programming
+
+# Terms #
+Cleep is the name of main application that runs in background in your device.
+
+CleepOs is the distributed Raspbian image file with Cleep application preinstalled (and other stuff like file system readonly, watchdog...)
 
 # Installation #
 * Download and install [CleepDesktop](https://github.com/tangb/CleepDesktop/releases), the software dedicated to manage your devices.

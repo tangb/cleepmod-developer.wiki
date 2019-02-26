@@ -1,4 +1,4 @@
-New CleepOS application consists of a main module that implements some functionalities specific to your module. This module must be developed in Python 2.7 because it is loaded in the main application as plug-in to extend capabilities.
+New CleepOS application consists of a main module that implements some functionalities specific to your module. This module must be developed in Python 2.7 because it is loaded in the main application as plug-in to extend core capabilities.
 
 So the first thing to do is to identify which type of module you wish to implement.
 
@@ -17,11 +17,11 @@ It implements all necessary stuff to work like:
 * Devices handling
 * Service start/stop
 * Message bus handling
+* Module crash report
 
 > All other following types inherit from this module and implement all these generic features
 
-### Skeleton ###
-If you want to inherit from RaspIotModule, follow this [tutorial](Module-RaspIotModule) that explains all necessary steps to realize.
+If you want to inherit from RaspIotModule, follow [RaspIotModule page](Module-RaspIotModule) that explains everything you need.
 
 ## Renderable module (_RaspIotRenderer_) ##
 A renderable module is a module which have capabilities to render some events.

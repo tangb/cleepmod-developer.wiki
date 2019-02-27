@@ -1,4 +1,4 @@
-This page describes what you need to do to create a new module based on class RaspIotModule.
+This page describes the base class of all RaspIot modules.
 
 # Main features
 This base class implements some features to help you develop quickly and properly new Cleep module.

@@ -45,7 +45,7 @@ To send command use function:
 * `self.send_command`: please refer to dedicated page [TODO] to see how it works
 
 ### Events ###
-Events are messages that propagate stimuli on all system.
+Events are messages that are propagated stimuli on all system.
 
 In your module you can send events to inform system something has been detected on your module. To take an simple example, the parameters module triggers every minute a time event. Each module is capable of executing something every time it receives an event. To continu on time event exemple, your module will receives every minute the time event from parameters module and you'll be able to execute an action every minute like cron does.
 

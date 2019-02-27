@@ -32,7 +32,7 @@ Your module logger is accessible with `self.logger` and it uses default python l
 > On CleepOs filesystem is on read-only so log file is volatile and destroyed after each device reboot.
 
 ## Message bus access ##
-One main purpose of this class is to connect and handle message from internal bus.
+One main purpose of this class is to connect and handle messages from internal bus.
 
 ### Commands ###
 Commands are messages that trigger some actions on other module. Please refer to module documentation to know which functions are implemented and their parameters.
@@ -45,29 +45,11 @@ To send command use function:
 * `self.send_command`: please refer to dedicated page [TODO] to see how it works
 
 ### Events ###
-Events are messages that propagate data on all modules and dedicated for automatic execution of specific behavior.
+Events are messages that propagate stimuli on all system.
 
-With events it's easy to trigger something every hours like crontab does when your module receives the time event.
+In your module you can send events to inform system something has been detected on your module. To take an simple example, the parameters module triggers every minute a time event. Each module is capable of executing something every time it receives an event. To continu on time event exemple, your module will receives every minute the time event from parameters module and you'll be able to execute an action every minute like cron does.
 
-### Skeleton ###
-```
-from raspiot.raspiot import RaspIotModule
+Available functions:
+* `self.send_event`: used to send an event. Please refer to dedicated page [TODO] to see how it works.
+* `self._event_received`: function called (if implemented in your module) each time an event if received. Charge of you to filter event that are useful for your module.
 
-class Mymodule(RaspIotModule):
-    def __init__(self, bootstrap, debug_enabled):
-        """
-        Constructor
-        Implements here all your module members
-        """
-        RaspIotModule.__init__(self, bootstrap, debug_enabled)
-
-    def _configure(self):
-        """
-        Module configuration
-        Implements here all your specific stuff (database connection...)
-        """
-        
-
-        """
-        """
-```

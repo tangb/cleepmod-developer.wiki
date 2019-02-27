@@ -1,0 +1,1 @@
+This class inherits from [RaspIot class](Class-RaspIot)

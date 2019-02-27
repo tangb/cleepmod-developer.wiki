@@ -6,6 +6,7 @@ It includes:
 * Configuration helper
 * Log handling
 * Message bus access
+* Module debug handling
 * Custom crash report
 
 ## Configuration helper ##
@@ -53,3 +54,14 @@ Available functions:
 * `self.send_event`: used to send an event. Please refer to dedicated page [TODO] to see how it works.
 * `self._event_received`: function called (if implemented in your module) each time an event if received. Charge of you to filter event that are useful for your module.
 
+### Crash report ###
+An instance of CrashReport is available in your class. You can access it using `self.crash_report`.
+
+We choose to use [sentry.io](https://sentry.io) platform to report module errors because they propose a free developer account suitable for Cleep needs and they provide python library.
+
+As crash report is specific to your module and only your module, you must declare a module variable called `MODULE_SENTRY_DSN` and fill it with client key you generated[TODO] for your project. This key will be used to configure your module crash report instance at module startup.
+
+When exception is uncatched in your source code, exception content should be sent to your sentry account dashboard. This will help you investigating on errors and fix them.
+
+#### Manual report ####
+In some case it useful to report errors that shouldn't exist but appear (and catched). It's possible to use your crash report instance to push some data willingly to sentry using `self.manual_report` function.

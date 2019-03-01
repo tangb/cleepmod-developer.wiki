@@ -1,3 +1,5 @@
+**WORK IN PROGRESS: this class is not finalized!**
+
 This class inherits from [RaspIotModule class](Class-RaspIotModule) and add helpers to handle properly some material resources.
 
 # Concept

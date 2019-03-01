@@ -1,13 +1,13 @@
 This page explains what Cleep application is composed of.
 
-# Core #
+# Core
 Core application is composed of few classes:
 * `Inventory` in charge of handling modules
 * `Bus` is a simple bus implementation without any external dependencies and allows different part of application to communicate each others
 * `RpcServer` that handles all external requests
 * Some `factories` in charge of referencing different kind of objects (like events, formatters)
 
-# Module #
+# Module
 Also know as `application`, a module is a part of CleepOs that extends capabilities of core with specific functions.
 
 Actually Inventory and RpcServer are core modules. But they are installed by default with core to allow application to work correctly by default. Some modules are automatically provided as core modules like:
@@ -27,5 +27,12 @@ A module is supposed to be distributed in CleepOs market and therefore must foll
 * It must follow specific directory structure to allow release build
 * It must use same language than Core (python2.7 for backend and AngularJS for frontend)
 
-# Cleep diagram #
+# Message bus
+Cleep application is articulated around a home-made internal message bus designed to push 2 kinds of message:
+* command to trigger some action
+* event to generate stimulii
+
+Base Cleep module class implements way to use this bus as simply as possible.
+
+# Cleep diagram
 > TODO

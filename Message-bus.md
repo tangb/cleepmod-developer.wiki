@@ -7,7 +7,7 @@ The internal bus is home-made bus that doesn't need external software. It's simp
 All modules inherits from BusClient class that connects module to internal bus and makes it available to each other. 
 
 # Commands #
-Commands are directly the name of module class methods.
+Command name is directly the name of module class method.
 
 Private class methods (methods starting by `_`) and class members are not exposed to other modules through the bus.
 

@@ -11,4 +11,4 @@ The best example is a microphone resource. 2 modules can't use the same micropho
 At module creation, a list of handled resource must be declared by all driver modules (microphone, speaker...).
 Once Cleep application started (and all modules initialized), a module can request the system to acquire resource. The driver module answers to the acquire request with the authorization to use it. Once the action processed by the requester, it releases the resource sending a release command and the resource is available for another module. If meanwhile an another module try to acquire too the same resource the driver won't return the authorization to use it.
 
-[TODO] workflow diagram
+> TODO: workflow diagram

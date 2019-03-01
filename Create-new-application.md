@@ -1,43 +1,33 @@
-New CleepOS application consists of a main module that implements some functionalities specific to your module. This module must be developed in Python 2.7 because it is loaded in the main application as plug-in to extend core capabilities.
+New CleepOS application consists of:
+* a module core developed in Python 2.7 that implements some functionalities specific to your module
+* an optionnal graphic part used to configure your module developed in angularjs
+* some optionnal dashboard widgets to display quickly some useful informations
 
-So the first thing to do is to identify which type of module you wish to implement.
+# Module core
+A module core must be written in Python 2.7 (we will migrate to Python 3.x during 2019) because it is integrated to Cleep core application.
 
-# Module type #
-First of all you have to choose between one of available type of module:
-* Generic module
-* Renderable module
-* Resource module
+The first thing to do is to identify your module needs and inherit your class from appropriate Cleep base class:
+* To build generic module that just need to use basic Cleep stuff, you can use [RaspIot class](Class-RaspIot)
+* To build a module that will create virtual devices, you should use [RaspIotModule class](Class-RaspIotModule). **It is the recommanded module type to choose by default.**
+* To build a driver that has non-concurrent material resources handling use [RaspIotResource class](Class-RaspIotResource)
+* To build a module that needs to render some infos (screen, sound, led panel...) use [RaspIotRenderer](Class-RaspIotRenderer)
 
-## Generic module (_RaspIotModule_) ##
-A standard module is a application that needs no specific feature.
-It implements all necessary stuff to work like:
-* Log handling
-* Module configuration handling
-* Application debug
-* Devices handling
-* Service start/stop
-* Message bus handling
-* Module crash report
+Once your base class identified, implements mandatory methods and members and your module will be ready to run.
 
-> All other following types inherit from this module and implement all these generic features
+# Module configuration
+A module configuration is based on angularjs web framework.
 
-If you want to inherit from RaspIotModule, follow [RaspIotModule page](Module-RaspIotModule) that explains everything you need.
+The configuration part is completely optional but is advised to help user to configure and interact with your module. By default Cleep provides main actions like install, uninstall and update displaying a tile with some infos about your module (name, description, version...).
 
-## Renderable module (_RaspIotRenderer_) ##
-A renderable module is a module which have capabilities to render some events.
-A typical renderable module is a module that displays some infos on a screen, but it can be also a module that send email.
+A configuration is composed of:
+* a service to map UI requests to RPC commands and handles properly errors
+* an angular component designed to be the configuration page
 
-> This class inherits from _RaspiotModule_ class so all its features are available
+Read this [article]() to get more informations about configuration page creation.
 
-### Skeleton ###
-If you want to inherit from RaspIotRenderer, follow this [tutorial](Module-RaspIotRenderer) that explains all necessary steps to realize.
+# Module widgets
+A widget is informations Cleep can display on main dashboard. A widget is necessary the content of a virtual device and consequently your core module must inherits from [RaspIotModule class](Class-RaspIotModule) and derived.
 
-## Resource module (_RaspIotResource_) ##
-Resource module is a more specific module, it implements some lock on a specific physical resources.
+A widget is a tile and must respect a layout to fit to other ones. But its content is completely free, you can display informations or/and add buttons to trigger some actions.
 
-A real exemple of a resource module is a module that needs audio hardware. It needs to get the right to get the resource before using it.
-
-> This class inherits from _RaspiotModule_ class so all its features are available
-
-### Skeleton ###
-If you want to inherit from RaspIotResource, follow this [tutorial](Module-RaspIotResource) that explains all necessary steps to realize.
+Read this [article]() to get more informations about widget creation.

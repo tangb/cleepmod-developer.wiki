@@ -10,7 +10,7 @@ Core application is composed of few classes:
 # Module #
 Also know as `application`, a module is a part of CleepOs that extends capabilities of core with specific functions.
 
-Actually Inventory and RpcServer are core modules. But they are installed by default with core to allow application to work correctly by default. Some modules are automatic provided as core modules like:
+Actually Inventory and RpcServer are core modules. But they are installed by default with core to allow application to work correctly by default. Some modules are automatically provided as core modules like:
 
 Cleep core is composed of bundle of applications (or modules) installed by default and which allow Cleep to provide vital part of application. You will find:
 * `System` module that implements system functions like basic hardware monitoring (CPU and memory) and system update. It also handles modules installation/uninstallation/update and configuration backup.

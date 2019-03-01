@@ -1,7 +1,7 @@
 This class inherits from [RaspIot base class](Class-RaspIot) and add helpers to handle properly your module devices.
 
-# Device term
-Device is the term used to described virtual device your module creates for its needs. To take a real example `Sensors` module creates a device per physical sensors (temperature, motion...) connected to the raspberry.
+# Virtual device term
+Virtual device is the term used to described device your module creates for its needs. To take a real example `Sensors` module creates a device per physical sensors (temperature, motion...) connected to the raspberry.
 
 This way of doing things allows:
 * to identify (thanks to specific device id) the emitter of an event, ie temperature device XXX emits event with value of 15°C

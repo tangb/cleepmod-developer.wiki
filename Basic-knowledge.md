@@ -19,7 +19,7 @@ Cleep core is composed of bundle of applications (or modules) installed by defau
 * `Network` is a module that helps user to configure device network (wireless and wired)
 * `Parameters` helps to configure system locale, network device name and sunset/sunrise computations
 
-> NB: `Inventory` and `RpcServer` are actually module
+> NB: `Inventory` and `RpcServer` are actually modules
 
 A module is supposed to be distributed in CleepOs market and therefore must follow some rules:
 * It must inherits from one of RaspIot base class (it allows your module to use internal bus and some extra behavior)

@@ -9,8 +9,6 @@ All modules inherits from BusClient class that connects module to internal bus a
 # Commands #
 Command name is directly the name of module class method.
 
-Private class methods (methods starting by `_`) and class members are not exposed to other modules through the bus.
-
 To call a command on a module, use the function `self.send_command(command, to, params=None, timeout=3.0)` where:
 * _command_ is the name of the command to call
 * _to_ is the name of module to send command to

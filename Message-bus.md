@@ -1,4 +1,4 @@
-All application modules are connected to each other by an internal bus. On this bus 2 types of messages are passing through:
+All application modules are connected to each other by an internal message bus. On this bus 2 types of messages are passing through:
 * _Command messages_ are typically a method a module offers to other module and system. A command is designed to execute something (force local weather update, turn on GPIO1...)
 * _Event messages_ are messages a module pushes to application to give feedback of something that occurred (time has changed, motion sensor is triggered...)
 
@@ -7,9 +7,9 @@ The internal bus is home-made bus that doesn't need external software. It's simp
 All modules inherits from BusClient class that connects module to internal bus and makes it available to each other. 
 
 # Commands #
-Commands are directly the name of class methods.
+Commands are directly the name of module class methods.
 
-Private class methods (methods starting by `_`) and class members are not exposed to other modules.
+Private class methods (methods starting by `_`) and class members are not exposed to other modules through the bus.
 
 To call a command on a module, use the function `self.send_command(command, to, params=None, timeout=3.0)` where:
 * _command_ is the name of the command to call

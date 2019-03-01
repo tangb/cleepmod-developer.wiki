@@ -6,7 +6,7 @@ The internal bus is home-made bus that doesn't need external software. It's simp
 
 All modules inherits from BusClient class that connects module to internal bus and makes it available to each other. 
 
-# Commands #
+# Commands
 Command name is directly the name of module class method.
 
 To call a command on a module, use the function `self.send_command(command, to, params=None, timeout=3.0)` where:
@@ -17,7 +17,7 @@ To call a command on a module, use the function `self.send_command(command, to, 
 
 The result of send_command is strictly the result of specified command.
 
-## Example ##
+## Example
 A module implements method:
 
     def my_cool_method(self, param1, param2='default'):
@@ -37,7 +37,7 @@ _my_cool_method_ will be executed on module _mymodule_ with _param1=test_. And t
         'param2': 'default'
     }
 
-## Not exposed command ##
+## Unexposed commands
 A method which starts with `_` is a private method in python.
 
 It is the same with command, a command that starts with `_` is not available to other modules but stays callable internally within the module.
@@ -45,7 +45,7 @@ It is the same with command, a command that starts with `_` is not available to 
 ## Special parameter command_sender ##
 Sometimes a command needs to know which module calls it. To get this information, add in your method parameters list the parameter `command_sender` and this parameter will be automatically filled by the system.
 
-### Example ###
+### Example
 
     # method in module called "module1"
     def my_cool_method(self, param1, command_sender, param2='default'):
@@ -66,7 +66,7 @@ Will output:
         'sender': 'module2'
     }
 
-# Events #
+# Events
 
 Events are the other type of message. An event is used to send an information about something is just happening.
 This is used to trigger some dedicated action on specific events.
@@ -77,7 +77,7 @@ Once loaded the factory gives developer a way to get instances of loaded events.
 
 > An event does not return values. It is just a message to push some information on application.
 
-## Why events factory? ##
+## Why events factory?
 The interest of this factory is the application core needs to know which events are handled by the application for several reasons:
 * The need to reference them for internal programming editor like [Scratch](https://scratch.mit.edu/).
 * Make sure event are homogenized on the application
@@ -85,18 +85,18 @@ The interest of this factory is the application core needs to know which events 
 * Add a way to disable them
 * Make sure the requested event is really available before using it
 
-## Event instance ##
+## Event instance
 An event is simple object that implements 2 functions:
 * _send_ to send the associated event name
 * _render_ to say the event can be rendered
 
-### send function ###
+### send function
 Send function allow you to push the event. Function signature is `send(params=None, device_id=None, to=None)` where:
 * _params_ is a dict of event parameters. Parameters are specific to each event.
 * _device_id_ can be specified to identify which device pushes the event.
 * _to_ can be specified to push message to specific module.
 
-### render function ###
+### render function
 Render function is a specific event feature that is handled only by [renderer modules](Module-RaspIotRenderer).
 
 Function signature is `render(types, params=None)` where:

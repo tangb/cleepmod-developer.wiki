@@ -26,7 +26,7 @@ A configuration is composed of:
 Read this [article]() to get more informations about configuration page creation.
 
 # Module widgets
-A widget is informations Cleep can display on main dashboard. A widget is necessary the content of a virtual device and consequently your core module must inherits from [RaspIotModule class](Class-RaspIotModule) and derived.
+A widget is informations Cleep can display on main dashboard. A widget is necessary the content of a [virtual device](Class-RaspIotModule#virtual-device-term) and consequently your core module must inherits from [RaspIotModule class](Class-RaspIotModule) and derived.
 
 A widget is a tile and must respect a layout to fit to other ones. But its content is completely free, you can display informations or/and add buttons to trigger some actions.
 

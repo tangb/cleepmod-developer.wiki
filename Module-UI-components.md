@@ -114,6 +114,8 @@ You can have inspiration taking a look on all available Cleep modules available 
 # Module widgets
 Module widgets are visual representation of a [virtual device](Class-RaspIotModule#virtual-device-term). It allows users to interact with your module quickly.
 
+A widget is, like configuration page, an AngularJS directive but it often contains less code than a configuration page. Please refer to configuration page component creation above to have base code.
+
 ## Guidelines
 AngularJS Material [md-card](https://material.angularjs.org/latest/demo/card) is the choosen style to display a widget. It is usually composed of:
 * a header that holds the virtual name and its type
@@ -150,3 +152,9 @@ Example of a typical widget
 All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.
 
 Take a look on [this page](desc.json) to see its content.
+
+## File naming convention
+The Cleep convention is to name files according to their utility, not their content like it could be usual in AngularJS development. Here is these naming conventions:
+* configuration files are named `<mymodule>.config.<extension>`
+* widget files are named `<mymodule>.widget.<extension>`
+* components files are named `<mymodule>.component.<extension>`

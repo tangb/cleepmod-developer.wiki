@@ -3,7 +3,7 @@ This page describes how to create UI components for your module
 # Frameworks
 Cleep frontend is using AngularJS (1.7.X and above) as javascript engine.
 
-It's also using [AngularJS Material library](https://material.angularjs.org/) for UI components.
+It's also using [AngularJS Material](https://material.angularjs.org) library for UI components.
 
 # Module service
 Good practice is to create an AngularJS `service` that contains all your module core functions access helper. This help you and other contributors to easily access your implemented features from frontend.

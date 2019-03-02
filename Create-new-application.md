@@ -1,6 +1,6 @@
 New CleepOS application consists of:
 * a module core developed in Python 2.7 that implements some functionalities specific to your module
-* an optionnal graphic part used to configure your module developed in angularjs
+* an optionnal graphic part used to configure your module developed in AngularJS
 * some optionnal dashboard widgets to display quickly some useful informations
 
 # Module core
@@ -15,7 +15,7 @@ The first thing to do is to identify your module needs and inherit your class fr
 Once your base class identified, you must declare and initialize mandatory [module variables](Module-variables).
 
 # Module configuration
-A module configuration is based on angularjs web framework.
+A module configuration is based on AngularJS web framework.
 
 The configuration part is completely optional but is advised to help user to configure and interact with your module.
 
@@ -23,7 +23,7 @@ By default Cleep provides some default actions like install, uninstall and updat
 
 A configuration is composed of:
 * a service to map UI requests to RPC commands and handles properly errors
-* an angular component designed to be the configuration page
+* an AngularJS component designed to be the configuration page
 
 Read this [article](Module-frontend#module-configuration-page) to get more informations about configuration page creation.
 

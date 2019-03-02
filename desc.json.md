@@ -1,4 +1,4 @@
-Cleep implements components lazy loading in angularjs using external library (OCLazyLoad). To perform this lazy load, Cleep must knows all different UI parts of your module and need to download a description file.
+Cleep implements components lazy loading in angularjs using external library (OCLazyLoad). To perform this lazy loading, Cleep must knows all different UI parts of your module and need to download a description file.
 
 This description file is called `desc.json` and must exists in your module frontend root directory. It exposes all UI resources in different sections explained below.
 
@@ -29,4 +29,4 @@ Description file is in **json** format and must follow this structure:
 > All sub-sections are not mandatory. If your module doesn't have CSS files, simply omit this sub-section or set css to []
 
 ## No configuration UI
-If your module doesn't need to expose configuration page, juste create a desc.json file in your frontend root directory with empty json structure `{}`. It will just avoid to get http 404 during module loading.
+If your module doesn't need to expose UI components, just create a desc.json file in your frontend root directory with empty json structure `{}`. It will just avoid to get http 404 during module loading.

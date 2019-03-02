@@ -32,7 +32,7 @@ Feel free to read this [documentation](https://docs.angularjs.org/guide/services
 
 > If you want more informations about RpcService, please take a look on [this page](Frontend-helpers), it will explain you all exiting frontend helpers.
 
-# Configuration page
+# Module configuration page
 Configuration page is composed of at least 2 files:
 * an html page
 * and a javascript file containing an [angularjs directive](https://docs.angularjs.org/guide/directive)

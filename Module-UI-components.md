@@ -1,12 +1,14 @@
 This page describes how to create UI components for your module
 
-# Module UI description
-All files that compose your module UI need to be declared in a file called `desc.json`. Take a look on [this page](desc.json) to see its content.
+# Frameworks
+Cleep frontend is using AngularJS (1.7.X and above) as javascript engine.
+
+It's also using [AngularJS Material library](https://material.angularjs.org/) for UI components.
 
 # Module service
-Good practice is to create an angularjs `service` that contains all your module core functions access helper. This help you and other contributors to easily access your implemented features from frontend.
+Good practice is to create an AngularJS `service` that contains all your module core functions access helper. This help you and other contributors to easily access your implemented features from frontend.
 
-An Cleep angularjs service looks like this:
+An Cleep AngularJS service looks like this:
 ```
 var myModuleService = function($q, $rootScope, rpcService) {
     var self = this;
@@ -24,7 +26,7 @@ var RaspIot = angular.module('RaspIot');
 RaspIot.service('myModuleService', ['$q', '$rootScope', 'rpcService', myModuleService]);
 ```
 
-Feel free to read this [documentation](https://docs.angularjs.org/guide/services) from angularjs official website for more informations.
+Feel free to read this [documentation](https://docs.angularjs.org/guide/services) from AngularJS official website for more informations.
 
 > If you want more informations about RpcService, please take a look on [this page](Frontend-helpers), it will explain you all exiting frontend helpers.
 
@@ -73,3 +75,19 @@ var RaspIot = angular.module('RaspIot');
 // as you can see, you must declare all services you need here (protected by ' due to minification process)
 RaspIot.directive('myModuleConfigDirective', ['myModuleService', 'raspiotService', myModuleConfigDirective])
 ```
+
+## Module configuration layout
+Configuration module page is injected in default Cleep module page that add a toolbar for your page.
+This toolbar contains:
+* `back` to exit from your page and return to applications list
+* your `application name`
+* the `version` of your application
+* a list of buttons to open external resources you provide in your module core (URL_XXX)
+
+## Guidelines
+Please take care of your module presentation. Try to copy default Cleep layout which is mostly composed of [md-list](https://material.angularjs.org/latest/demo/list)
+
+# Module UI description
+All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.
+
+Take a look on [this page](desc.json) to see its content.

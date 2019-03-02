@@ -5,7 +5,7 @@ Cleep frontend is using AngularJS (1.7.X and above) as javascript engine.
 
 It's also using [AngularJS Material](https://material.angularjs.org) library for UI components.
 
-Cleep loads by default great icon library provided by (material-design-icons website)[https://materialdesignicons.com/]. Take a look on amazing available icons and abuse of it ;-)
+Cleep loads by default great icon library provided by [material-design-icons website](https://materialdesignicons.com/). Take a look on amazing available icons and abuse of it ;-)
 
 # Module service
 Good practice is to create an AngularJS `service` that contains all your module core functions access helper. This help you and other contributors to easily access your implemented features from frontend.

@@ -80,12 +80,32 @@ RaspIot.directive('myModuleConfigDirective', ['myModuleService', 'raspiotService
 Configuration module page is injected in default Cleep module page that add a toolbar for your page.
 This toolbar contains:
 * `back` to exit from your page and return to applications list
-* your `application name`
+* your application `name`
 * the `version` of your application
 * a list of buttons to open external resources you provide in your module core (URL_XXX)
 
 ## Guidelines
-Please take care of your module presentation. Try to copy default Cleep layout which is mostly composed of [md-list](https://material.angularjs.org/latest/demo/list)
+Please take care of your module presentation. Try to copy default Cleep layout which is mostly composed of [md-list](https://material.angularjs.org/latest/demo/list) which look like this:
+```
+<!-- this is the advised default container -->
+<div layout="column" layout-padding ng-cloak>
+    <!-- the main md-list -->
+    <md-list>
+        <!-- you can separate sections of your page using md-subheader -->
+        <md-subheader class="md-no-sticky">Email provider</md-subheader>
+        <md-list-item>
+            <!-- it is great to put an icon at the beginning of a line to bring some graphic elements -->
+            <md-icon md-svg-icon="chevron-right" class="md-avatar"></md-icon>
+            <p>My cool option</p>
+            <!-- you can add multiple div to display more things, don't forget to add md-secondary class -->
+            <div class="md-secondary">
+               <md-button class="md-primary">Click me</md-button>
+            </div>
+        </md-list-item>
+       ...
+    </md-list>
+</div>
+```
 
 # Module UI description
 All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.

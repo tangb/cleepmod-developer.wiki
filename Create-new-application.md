@@ -17,7 +17,9 @@ Once your base class identified, you must declare and initialize mandatory [modu
 # Module configuration
 A module configuration is based on angularjs web framework.
 
-The configuration part is completely optional but is advised to help user to configure and interact with your module. By default Cleep provides main actions like install, uninstall and update displaying a tile with some infos about your module (name, description, version...).
+The configuration part is completely optional but is advised to help user to configure and interact with your module.
+
+By default Cleep provides some default actions like install, uninstall and update displayed on a tile with some infos about your module (name, description, version...).
 
 A configuration is composed of:
 * a service to map UI requests to RPC commands and handles properly errors

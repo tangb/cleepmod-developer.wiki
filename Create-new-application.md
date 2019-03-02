@@ -12,7 +12,7 @@ The first thing to do is to identify your module needs and inherit your class fr
 * To build a driver that has non-concurrent material resources handling use [RaspIotResource class](Class-RaspIotResource)
 * To build a module that needs to render some infos (screen, sound, led panel...) use [RaspIotRenderer](Class-RaspIotRenderer)
 
-Once your base class identified, implements mandatory methods and [variables](Module-variables) and your module will be ready to run.
+Once your base class identified, you must declare and initialize mandatory [module variables](Module-variables).
 
 # Module configuration
 A module configuration is based on angularjs web framework.

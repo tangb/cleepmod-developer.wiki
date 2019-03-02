@@ -112,7 +112,39 @@ Please take care of your module presentation. Try to copy default Cleep layout w
 You can have inspiration taking a look on all available Cleep modules available on [Github](https://github.com/tangb?tab=repositories&q=cleepmod-)
 
 # Module widgets
-Module widgets are representation of a virtual device. It allows 
+Module widgets are visual representation of a [virtual device](Class-RaspIotModule#virtual-device-term). It allows users to interact with your module quiclky.
+
+## Guidelines
+AngularJS Material [md-card](https://material.angularjs.org/latest/demo/card) is the choosen style to display a widget. It is usually composed of:
+* a header that holds the virtual name and its type
+* a content that contains the thing to show (a temperature, a button...)
+* sometimes it is useful to add a footer to show the last update time or another useful info.
+
+Example of a typical widget
+```
+<md-card class="widget-bg-color" style="width: 250px;">
+    <md-card-header>
+        <md-card-avatar>
+            <md-icon md-svg-icon="access-point"></md-icon>
+        </md-card-avatar>
+        <md-card-header-text>
+            <span class="md-title">{{widgetCtl.device.name}}</span>
+            <span class="md-subhead">{{widgetCtl.device.type | firstUpper}}</span>
+        </md-card-header-text>
+    </md-card-header>
+    <md-card-content layout="row" layout-align="space-around center" md-colors="{{widgetCtl.device.__widget.mdcolors}}">
+        <div>
+            <md-icon md-svg-icon="access-point" class="icon-md"></md-icon>
+        </div>
+    </md-card-content>
+    <md-card-footer>
+        <md-icon md-svg-icon="clock">
+            <md-tooltip md-direction="top">Last update</md-tooltip>
+        </md-icon>
+        <span>{{widgetCtl.device.lastupdate | hrDatetime:true}}</span>
+    </md-card-footer>
+</md-card>
+```
 
 # Module UI description
 All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.

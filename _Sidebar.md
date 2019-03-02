@@ -3,4 +3,5 @@
 3. [Create new application](Create-new-application)
    - [Backend](Module-backend)
    - [Frontend](Module-frontend)
-4. [Build my application](Build-application)
+4. [Build application](Build-application)
+5. [Publish application](Publish-application)

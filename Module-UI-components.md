@@ -1,7 +1,7 @@
 This page describes how to create UI components for your module
 
 # Module UI description
-All files that compose your module UI need to be described in a file called `desc.json`. Take a look on [this page](desc.json) to see its content.
+All files that compose your module UI need to be declared in a file called `desc.json`. Take a look on [this page](desc.json) to see its content.
 
 # Angular service
 Good practice is to create an angularjs `service` that contains all your module core functions access helper. This help you and other contributors to easily access your implemented features from frontend.
@@ -32,6 +32,7 @@ Feel free to read this [documentation](https://docs.angularjs.org/guide/services
 Configuration page is composed of at least 2 files:
 * an html page
 * and a javascript file containing an [angularjs directive](https://docs.angularjs.org/guide/directive)
+* maybe a stylesheet file (css)
 
 The directive can be declared like this:
 ```

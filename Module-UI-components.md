@@ -3,7 +3,7 @@ This page describes how to create UI components for your module
 # Module UI description
 All files that compose your module UI need to be declared in a file called `desc.json`. Take a look on [this page](desc.json) to see its content.
 
-# Angular service
+# Module service
 Good practice is to create an angularjs `service` that contains all your module core functions access helper. This help you and other contributors to easily access your implemented features from frontend.
 
 An Cleep angularjs service looks like this:

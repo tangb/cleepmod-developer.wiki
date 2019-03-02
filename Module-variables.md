@@ -1,6 +1,6 @@
 To define your module properly some class constants must be declared:
-* `MODULE_AUTHOR` _[string]_ fill it with your name, nickname or email address [string]
-* `MODULE_VERSION` _[string]_ set your module version [string]. See more explanations below.
+* `MODULE_AUTHOR` _[string]_ fill it with your name, nickname or email address.
+* `MODULE_VERSION` _[string]_ set your module version. See more explanations below.
 * `MODULE_DEPS` _[list[string]]_ list of module Cleep dependencies.
 * `MODULE_COUNTRY` _[string|None]_ set country code where this module is installable. It must respect [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) format.
 * `MODULE_PRICE` _[float|0]_ **useless for now**. Will set the price of your module. 0 means free app.

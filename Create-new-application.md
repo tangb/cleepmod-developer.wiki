@@ -5,15 +5,11 @@ New CleepOS application consists of:
 * some optional components
 
 # Module core
-A module core must be written in Python 2.7 (we will migrate to Python 3.x during 2019) because it is integrated to Cleep core application.
+Your module core is the heart of the new feature you bring to Cleep.
+It must be written in Python 2.7 because it is integrated to Cleep core application at startup.
 
-The first thing to do is to identify your module needs and inherit your class from appropriate Cleep base class:
-* To build generic module that just need to use basic Cleep stuff, you can use [RaspIot class](Class-RaspIot)
-* To build a module that will create virtual devices, you should use [RaspIotModule class](Class-RaspIotModule). **It is the recommended module type to choose by default.**
-* To build a driver that has non-concurrent material resources handling use [RaspIotResource class](Class-RaspIotResource)
-* To build a module that needs to render some infos (screen, sound, led panel...) use [RaspIotRenderer](Class-RaspIotRenderer)
-
-Once your base class identified, you must declare and initialize mandatory [module variables](Module-variables).
+Module core must inherits from one of base Cleep classes to answer to default behavior.
+Please follow this [article](Module-backend) to get more informations.
 
 # Module configuration
 A module configuration is based on AngularJS web framework.

@@ -5,6 +5,8 @@ Cleep frontend is using AngularJS (1.7.X and above) as javascript engine.
 
 It's also using [AngularJS Material](https://material.angularjs.org) library for UI components.
 
+Cleep loads by default great icon library provided by (material-design-icons website)[https://materialdesignicons.com/]. Take a look on amazing available icons and abuse of it ;-)
+
 # Module service
 Good practice is to create an AngularJS `service` that contains all your module core functions access helper. This help you and other contributors to easily access your implemented features from frontend.
 
@@ -106,6 +108,8 @@ Please take care of your module presentation. Try to copy default Cleep layout w
     </md-list>
 </div>
 ```
+
+You can have inspiration taking a look on all available Cleep modules available on (Github)[https://github.com/tangb?tab=repositories&q=cleepmod-]
 
 # Module UI description
 All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.

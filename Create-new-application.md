@@ -32,4 +32,4 @@ A widget is informations Cleep can display on main dashboard. A widget is necess
 
 A widget is a tile and must respect a layout to fit to other ones. But its content is completely free, you can display informations or/and add buttons to trigger some actions.
 
-Read this [article]() to get more informations about widget creation.
+Read this [article](Module-UI-components#module-widgets) to get more informations about widget creation.

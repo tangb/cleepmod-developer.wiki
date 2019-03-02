@@ -155,8 +155,8 @@ An example is the Gpios module that implements a gpiosPins component designed to
 
 Like widget or configuration page, a component is an AngularJS directive. Please follow configuration page tutorial above.
 
-# Module UI description
-All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.
+# Module description
+All files that compose your module user interface must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.
 
 Take a look on [this page](desc.json) to see its content.
 

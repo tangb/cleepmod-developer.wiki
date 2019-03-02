@@ -37,24 +37,32 @@ The directive can be declared like this:
 ```
 var myModuleConfigDirective = function(myModuleService, raspiotService) {
 
+    // definition of the core of your module configuration component
     var myModuleController = ['$scope', function($scope)
     {
+        // called during component initialization
         self.init = function()
         {
+            // you may need to call here your module configuration
             ...
         }
+
+        // you will declare here all functions you need to interact with ui
+        ...
     };
 
+    // link function is called during angularjs digest process before your module template is loaded.
+    // It is useful to implement this function to perform some task before template is loaded.
     var myModuleLink = function(scope, element, attrs, controller) {
         controller.init();
     };
 
     return {
-        templateUrl: 'mymodule.config.html',
+        templateUrl: 'mymodule.config.html', // refer to your module template with local path. Cleep will handle valid path during loading.
         scope: true,
-        controller: myModuleController,
-        controllerAs: 'myModuleCtl',
-        link: myModuleLink
+        controller: myModuleController, // refer to the var myModuleController declared above.
+        controllerAs: 'myModuleCtl', // the accessor of your controller within your template
+        link: myModuleLink // refer to the var myModuleLink declared above
     };
 };
 

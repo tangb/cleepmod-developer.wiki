@@ -109,7 +109,7 @@ Please take care of your module presentation. Try to copy default Cleep layout w
 </div>
 ```
 
-You can have inspiration taking a look on all available Cleep modules available on (Github)[https://github.com/tangb?tab=repositories&q=cleepmod-]
+You can have inspiration taking a look on all available Cleep modules available on [Github](https://github.com/tangb?tab=repositories&q=cleepmod-)
 
 # Module UI description
 All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.

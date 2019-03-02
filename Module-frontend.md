@@ -1,4 +1,4 @@
-This page describes how to create UI components for your module
+This page describes how to create UI components for your application
 
 # Frameworks
 Cleep frontend is using AngularJS (1.7.X and above) as javascript engine.

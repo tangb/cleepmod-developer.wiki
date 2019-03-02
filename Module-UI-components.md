@@ -112,12 +112,12 @@ Please take care of your module presentation. Try to copy default Cleep layout w
 You can have inspiration taking a look on all available Cleep modules available on [Github](https://github.com/tangb?tab=repositories&q=cleepmod-)
 
 # Module widgets
-Module widgets are visual representation of a [virtual device](Class-RaspIotModule#virtual-device-term). It allows users to interact with your module quiclky.
+Module widgets are visual representation of a [virtual device](Class-RaspIotModule#virtual-device-term). It allows users to interact with your module quickly.
 
 ## Guidelines
 AngularJS Material [md-card](https://material.angularjs.org/latest/demo/card) is the choosen style to display a widget. It is usually composed of:
 * a header that holds the virtual name and its type
-* a content that contains the thing to show (a temperature, a button...)
+* a content that contains the data to show (a temperature, a button...)
 * sometimes it is useful to add a footer to show the last update time or another useful info.
 
 Example of a typical widget

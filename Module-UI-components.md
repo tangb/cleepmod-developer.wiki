@@ -148,6 +148,13 @@ Example of a typical widget
 </md-card>
 ```
 
+# Module components
+Module components are AngularJS components (or directive) you created to help to configure something and which needs to be shared for all applications or widgets.
+
+An example is the Gpios module that implements a gpiosPins component designed to help user to select raspberry pi GPIO pins. This component is used in the gpios module but it can also be used by other applications that need to handle GPIO pins (sensors module, shutter module...).
+
+Like widget or configuration page, a component is an AngularJS directive. Please follow configuration page tutorial above.
+
 # Module UI description
 All files that compose your module UI must be declared in a file called `desc.json`. It is mandatory to properly load your frontend application at the right time.
 

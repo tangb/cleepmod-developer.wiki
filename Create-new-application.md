@@ -25,7 +25,7 @@ A configuration is composed of:
 * a service to map UI requests to RPC commands and handles properly errors
 * an angular component designed to be the configuration page
 
-Read this [article]() to get more informations about configuration page creation.
+Read this [article](Module-frontend#module-configuration-page) to get more informations about configuration page creation.
 
 # Module widgets
 A widget is informations Cleep can display on main dashboard. A widget is necessary the content of a [virtual device](Class-RaspIotModule#virtual-device-term) and consequently your core module must inherits from [RaspIotModule class](Class-RaspIotModule) and derived.

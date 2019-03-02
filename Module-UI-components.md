@@ -26,6 +26,6 @@ RaspIot.service('myModuleService', ['$q', '$rootScope', 'rpcService', myModuleSe
 
 Feel free to read this [documentation](https://docs.angularjs.org/guide/services) from angularjs official website for more informations.
 
-> If you want more informations about RpcService, please take a look on this page, it will explain you all exiting frontend helpers.
+> If you want more informations about RpcService, please take a look on [this page](Frontend-helpers), it will explain you all exiting frontend helpers.
 
 # Configuration page

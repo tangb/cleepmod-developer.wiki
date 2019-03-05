@@ -52,7 +52,8 @@ In your module you can send events to inform system something has been detected 
 
 Available functions:
 * `self.send_event`: used to send an event. Please refer to dedicated page [TODO] to see how it works.
-* `self._event_received`: function called (if implemented in your module) each time an event if received. Charge of you to filter event that are useful for your module.
+
+Any module can received events from other modules. Declare function `event_received(event)` and your module will be able to receive all events. Then filter only those you need to handle checking `event['event]` value.
 
 ## Debug handling
 It is possible to debug only your module. This feature is configurable using `Troubleshoot` tab from `System` module (in configuration page) but you can tweak debug status by yourself using available functions:

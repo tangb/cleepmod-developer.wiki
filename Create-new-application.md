@@ -6,7 +6,7 @@ New CleepOS application consists of:
 
 # Module core
 Your module core is the heart of the new feature you bring to Cleep.
-It must be written in Python 2.7 because it is integrated to Cleep core application at startup.
+It must be written in Python 2.7 because it is loaded by Cleep core application during startup.
 
 Module core must inherits from one of base Cleep classes to answer to default behavior.
 Please follow this [article](Module-backend) to get more informations.

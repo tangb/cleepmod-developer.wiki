@@ -103,6 +103,8 @@ Function signature is `render(types, params=None)` where:
 * _types_ is a list of type that should render the event
 * _params_ is a dict of event parameters. Parameters are specific to each event.
 
+We just said an event have function render, this is a specific concept that is explained here [Render concept](Render-concept)
+
 # Troubleshoot #
 Sometimes some timeout occurs without reason. Maybe you introduced loop in your code and the second message will failed after timeout. So take care and keep in mind there is no watchdog implemented to detect this behavior!
 

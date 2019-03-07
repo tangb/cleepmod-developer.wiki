@@ -1,6 +1,6 @@
 All application modules are connected to each other by an internal message bus. On this bus 2 types of messages are passing through:
-* _Command messages_ are typically a method a module offers to other module and system. A command is designed to execute something (force local weather update, turn on GPIO1...)
-* _Event messages_ are messages a module pushes to application to give feedback of something that occurred (time has changed, motion sensor is triggered...)
+* `Command` messages are typically a method a module offers to others modules and system. A command is designed to execute something (force local weather update, turn on GPIO1...)
+* `Event` messages are messages a module pushes to application to give feedback of something that occurred (time has changed, motion sensor is triggered...)
 
 The internal bus is home-made bus that doesn't need external software. It's simply a list of queues instantiated at application startup for each installed modules. Queues are implement like FIFO and they does not support retries. To avoid saturation, messages are destroyed after specified timeout.
 

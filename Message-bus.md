@@ -38,12 +38,12 @@ _my_cool_method_ will be executed on module _mymodule_ with _param1=test_. And t
     }
 
 ## Unexposed commands
-A method which starts with `_` is a private method in python.
+A method starting with `_` is a private method in python.
 
-It is the same with command, a command that starts with `_` is not available to other modules but stays callable internally within the module.
+It is the same with command, a command starting with `_` is not available to other modules but stays callable internally within the module.
 
-## Special parameter command_sender ##
-Sometimes a command needs to know which module calls it. To get this information, add in your method parameters list the parameter `command_sender` and this parameter will be automatically filled by the system.
+## Special parameter command_sender
+Sometimes a command needs to know which module calls it. To get this information, add in your method parameters list the parameter `command_sender` and this parameter will be automatically filled by the bus during command call.
 
 ### Example
 

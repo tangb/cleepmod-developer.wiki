@@ -13,7 +13,7 @@ To call a command on a module, use the function `self.send_command(command, to, 
 * _command_ is the name of the command to call
 * _to_ is the name of module to send command to
 * _params_ is the command parameters (a dict or None)
-* _timeout_ is the delay is seconds before giving up. Default is 3 seconds.
+* _timeout_ is the delay in seconds before giving up. Default is 3 seconds.
 
 The result of send_command is strictly the result of specified command.
 

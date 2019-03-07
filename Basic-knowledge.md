@@ -30,7 +30,7 @@ Cleep application is articulated around a home-made internal message bus designe
 * command to trigger some action
 * event to generate stimulii
 
-Base Cleep module class implements way to use this bus as simply as possible. You can find message bus explained in [this page](Message-Bus).
+Base Cleep classes implements way to use this bus as simply as possible. You can find message bus explained in [this page](Message-Bus).
 
 # Cleep diagram
 > TODO

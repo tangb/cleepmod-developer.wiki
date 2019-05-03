@@ -16,13 +16,15 @@ Description file is in **json** format and must follow this structure:
         "js": [...],
         "html": [...],
         "css": [...]
-    }
+    },
+    "res": [...]
 }
 ```
 
 * `icon` section just contains a string that refer to your application icon. Please consult [Material Design Icons website](https://materialdesignicons.com/) and choose icon that best represents your application.
 * `global` section contains data that will be loaded during web application startup. In this section you need to set your angularjs module service, all your shared components files (or directives using angularjs terms) and your widgets files.
 * `config` section is concerning only your module configuration files. These specified files are loaded only if user access to module configuration page.
+* `res` section allows you to add external resources like images, fonts... to be added to application release archive.
 
 > Note each sub-sections `js`, `css`, `html` are separated because resources are processed differently according to their type.
 

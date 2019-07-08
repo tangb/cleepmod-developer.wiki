@@ -43,10 +43,10 @@ At end you should get environement like this:
 ├── ...
 ```
 
-## Remotedev ##
-By default `developer` application installs on the device a software called `remotedev`. This software is a tool that syncs your local development environment to the device.
+## Cleep-cli ##
+By default `developer` application installs on the device a software called `cleep-cli`. This software is a tool that syncs your local development environment to the device.
 
-Remotedev is configured as server on the device and listen for client connections. So you need to install remotedev on your local desktop environment. To perform installation please follow this [page](https://github.com/tangb/cleepmod-developer/wiki/Remotedev).
+Follow Cleep-cli [watch usage](https://github.com/tangb/cleep-cli#watch-usage) to properly configure your local development environment.
 
 ## Application structure ##
 A CleepOS application is composed of specific directory structure to handle properly frontend and backend files. You can initiate your repository with structure like this:

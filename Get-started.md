@@ -69,14 +69,4 @@ A CleepOS application is composed of specific directory structure to handle prop
 * _Scripts_ directory is the place you will store all your application install/uninstall scripts
 
 # Developing application #
-Once everything is installed, you can open editor of your choice and launch in terminal remotedev to synchronize your source code:
-```
-Linux/macos
-remotedev
-
-Windows
-remotedev.py
-```
-**Don't forget to launch remotedev each time you start to develop !**
-
 Now you're ready! Follow the page [how to create new application](Create-new-application) to start developing you're own application.
